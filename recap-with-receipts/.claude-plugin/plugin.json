@@ -10,6 +10,7 @@
   "homepage": "https://github.com/Lampodigital/meeting-recap-skill",
   "repository": "https://github.com/Lampodigital/meeting-recap-skill",
   "supportUrl": "https://github.com/Lampodigital/meeting-recap-skill/issues",
+  "privacyPolicyUrl": "https://github.com/Lampodigital/meeting-recap-skill/blob/main/recap-with-receipts/PRIVACY.md",
   "license": "MIT",
   "keywords": ["meeting", "transcript", "recap", "minutes", "action-items", "vtt", "srt"]
 }

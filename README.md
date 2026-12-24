@@ -139,7 +139,7 @@ This calls the model and counts against your Claude usage.
 
 The plugin is [one file of written instructions](recap-with-receipts/skills/meeting-recap/SKILL.md). It has no program, server or account, and it collects nothing.
 
-Claude reads the transcript like any other file you give it, under the terms of your Claude plan. For a DOCX file Claude may ask to run `unzip` and `sed` on your computer to get the text out. The skill saves files and sends emails only if you ask.
+Claude reads the transcript like any other file you give it, under the terms of your Claude plan. For a DOCX file Claude may ask to run `unzip` and `sed` on your computer to get the text out. The skill saves files and sends emails only if you ask. See the [privacy policy](recap-with-receipts/PRIVACY.md).
 
 ## Calls stored in a recording app
 

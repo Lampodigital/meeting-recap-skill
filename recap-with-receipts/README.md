@@ -18,6 +18,8 @@ The plugin is one file of written instructions. It has no program, server or acc
 
 The skill works from files. If you ask for a call by name and have a tool connected that can fetch transcripts, Claude can use that too. The instructions name the tools of [Recapino](https://recapino.app), a paid Mac app that records and transcribes calls. We make Recapino. You don't need it to use this plugin.
 
+The [privacy policy](PRIVACY.md) says the same in more detail.
+
 ## Known limits
 
 - If the transcription got a name or a number wrong, the recap may repeat the mistake.
