@@ -1,0 +1,15 @@
+{
+  "name": "recap-with-receipts",
+  "displayName": "Recap with Receipts",
+  "version": "1.0.0",
+  "description": "Turns a meeting transcript (VTT, SRT, TXT, Markdown, DOCX) into a recap with attendees, decisions, action items with owner and date, open questions and a follow-up email draft. Every decision and action item points back to the line it came from.",
+  "author": {
+    "name": "Recapino",
+    "url": "https://recapino.app"
+  },
+  "homepage": "https://github.com/Lampodigital/meeting-recap-skill",
+  "repository": "https://github.com/Lampodigital/meeting-recap-skill",
+  "supportUrl": "https://github.com/Lampodigital/meeting-recap-skill/issues",
+  "license": "MIT",
+  "keywords": ["meeting", "transcript", "recap", "minutes", "action-items", "vtt", "srt"]
+}

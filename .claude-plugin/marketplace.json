@@ -1,0 +1,12 @@
+{
+  "name": "meeting-recap-skill",
+  "description": "One plugin that turns meeting transcripts into recaps you can check.",
+  "owner": { "name": "Recapino" },
+  "plugins": [
+    {
+      "name": "recap-with-receipts",
+      "source": "./",
+      "description": "Turns a meeting transcript into a recap whose decisions and action items point back to the line they came from."
+    }
+  ]
+}
