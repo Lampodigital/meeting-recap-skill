@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "recap-with-receipts",
-      "source": "./",
+      "source": "./recap-with-receipts",
       "description": "Turns a meeting transcript into a recap whose decisions and action items point back to the line they came from."
     }
   ]
